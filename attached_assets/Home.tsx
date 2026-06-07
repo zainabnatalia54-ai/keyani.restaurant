@@ -8,7 +8,6 @@ import { useCart } from "@/context/CartContext";
 import { useToast } from "@/hooks/use-toast";
 import imgBeefNihari from "@assets/IMG_8093_1780661578261.jpeg";
 import imgKabliPulao from "@assets/IMG_8094_1780661578261.jpeg";
-import imgBeefSeekhKabab from "@assets/IMG_8105_1780778107168.jpeg";
 import imgWhiteKarahi from "@assets/IMG_8097_1780661578261.jpeg";
 import imgChickenTikka from "@assets/c76c6d45-3101-47f5-90c2-bb0e3a83d8f0_1780660063198.jpeg";
 import imgChickenSeekhKabab from "@assets/f66ba0d0-579e-4603-b4b8-dabb30a7101a_1780660063198.jpeg";
@@ -48,15 +47,6 @@ const DAILY_DISHES = [
     halfPrice: 550,
     image: imgKabliPulao,
     tag: "Frontier Specialty",
-  },
-  {
-    id: "dotd-seekh-kebab",
-    name: "Beef Seekh Kebab",
-    description: "Minced beef packed with herbs and spices, hand-pressed onto skewers and grilled over live charcoal until perfectly charred. Served with mint chutney and Afghani nan.",
-    price: 1040,
-    halfPrice: 590,
-    image: imgBeefSeekhKabab,
-    tag: "BBQ Special",
   },
   {
     id: "dotd-chicken-white-karahi",
