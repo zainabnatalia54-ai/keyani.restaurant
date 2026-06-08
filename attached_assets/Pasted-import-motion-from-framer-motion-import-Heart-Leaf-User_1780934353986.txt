@@ -1,0 +1,198 @@
+import { motion } from "framer-motion";
+import { Heart, Leaf, Users, Star } from "lucide-react";
+import imgGTRoadBuilding from "@assets/IMG_8098_1780661693525.jpeg";
+
+export default function About() {
+  return (
+    <div className="min-h-screen bg-background pt-24 pb-20">
+      
+      {/* Our Story */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+            >
+              <div className="inline-block bg-primary/20 text-primary font-bold px-4 py-1 rounded-full text-sm mb-6">
+                Est. 1985 — Family Owned
+              </div>
+              <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6 text-primary">Our Story</h2>
+              <div className="prose prose-lg dark:prose-invert">
+                <p className="text-muted-foreground text-lg leading-relaxed">
+                  In 1985, the Keyani family opened a small eatery in Wah Cantt with one simple belief: that good food, made honestly, speaks for itself. No shortcuts. No compromises. Just recipes that had been perfected over generations, cooked with the same care every single day.
+                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                  More than four decades later, we are still family owned and operated. The same hands that built this place still guide it. The recipes haven't changed — because they don't need to. What started as a morning nashta spot has grown into something the whole city calls home, and we wouldn't have it any other way.
+                </p>
+              </div>
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="flex flex-col gap-3"
+            >
+              <div className="rounded-2xl overflow-hidden shadow-2xl h-[400px] lg:h-[480px]">
+                <img
+                  src={imgGTRoadBuilding}
+                  alt="Keyani Restaurant GT Road branch on Pakistan Independence Day"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="flex items-start gap-2 px-1">
+                <span className="text-lg">🇵🇰</span>
+                <p className="text-sm text-muted-foreground leading-snug">
+                  Our GT Road branch, lit in green and white on <span className="font-semibold text-foreground">14th August — Pakistan Independence Day</span>. A night we look forward to every year.
+                </p>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Our Values */}
+      <section className="py-16 md:py-24 bg-card border-y border-border">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="font-serif text-4xl md:text-5xl font-bold">What We Stand For</h2>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="bg-background p-8 rounded-2xl border border-border flex gap-4"
+            >
+              <Heart className="h-10 w-10 text-primary shrink-0" />
+              <div>
+                <h3 className="font-serif text-2xl font-bold mb-3">Family First</h3>
+                <p className="text-muted-foreground">We built this restaurant for families. Every table is a place where generations sit together, share stories, and eat well.</p>
+              </div>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.1 }}
+              className="bg-background p-8 rounded-2xl border border-border flex gap-4"
+            >
+              <Leaf className="h-10 w-10 text-primary shrink-0" />
+              <div>
+                <h3 className="font-serif text-2xl font-bold mb-3">Fresh Every Day</h3>
+                <p className="text-muted-foreground">Nothing is stored from yesterday. Our ingredients arrive fresh every morning and are prepared the same day.</p>
+              </div>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="bg-background p-8 rounded-2xl border border-border flex gap-4"
+            >
+              <Users className="h-10 w-10 text-primary shrink-0" />
+              <div>
+                <h3 className="font-serif text-2xl font-bold mb-3">Community Roots</h3>
+                <p className="text-muted-foreground">We're not a chain. We're your neighbours. Wah Cantt is home, and we're proud to serve the people who've supported us from the beginning.</p>
+              </div>
+            </motion.div>
+            
+            <motion.div 
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.3 }}
+              className="bg-background p-8 rounded-2xl border border-border flex gap-4"
+            >
+              <Star className="h-10 w-10 text-primary shrink-0" />
+              <div>
+                <h3 className="font-serif text-2xl font-bold mb-3">No Compromises</h3>
+                <p className="text-muted-foreground">We'd rather serve fewer dishes done right than a long menu done halfway. Quality over everything.</p>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Quality You Can Taste */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-2xl h-[400px] lg:h-[500px]"
+            >
+              <img 
+                src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80" 
+                alt="Fresh ingredients cooking" 
+                className="w-full h-full object-cover"
+              />
+            </motion.div>
+            <motion.div
+              initial={{ opacity: 0, x: 30 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6 }}
+              className="order-1 lg:order-2"
+            >
+              <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6 text-primary">Quality You Can Taste</h2>
+              <div className="prose prose-lg dark:prose-invert">
+                <p className="text-muted-foreground text-lg leading-relaxed">
+                  We don't cut corners on ingredients. Our beef comes from trusted local butchers. Our spices are freshly ground. Our oil is changed daily. You can taste the difference — and that's the whole point.
+                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                  Our kitchen is not a shortcut. Every karahi is made fresh to order. Every kebab is grilled on live charcoal. Every cup of chai is simmered the slow way. Even our ice cream is made hygienically right here in our own kitchen — not bought from a factory, but prepared in-house the way we believe dessert should be.
+                </p>
+                <p className="text-muted-foreground text-lg leading-relaxed mt-4">
+                  We also take pride in serving authentic cultural dishes that most restaurants simply don't offer — including traditional Pakhtun and regional specialties like Namkeen Rosh, slow-cooked the old way with nothing but good meat, salt, and time. These are dishes that carry a history, and we serve them with the respect they deserve.
+                </p>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Family-Friendly */}
+      <section className="py-20 bg-primary text-primary-foreground text-center">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6 text-white">A Place for Everyone</h2>
+            <p className="text-xl leading-relaxed text-white/90">
+              Whether you're coming in with young kids, celebrating a family milestone, or just grabbing chai with a friend — you're welcome here. We have space for large family gatherings, a comfortable atmosphere for office teams, and a menu that has something for everyone at every age.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* Serving the Community */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4 max-w-4xl text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6">Serving the Community Since Day One</h2>
+            <p className="text-muted-foreground text-lg leading-relaxed">
+              We've watched Wah Cantt grow. We've served the same families across three generations. We've hosted engagements, school reunions, cricket victories, and Sunday mornings that stretched into afternoon. We're not just a restaurant — we're part of the fabric of this city. And that means everything to us.
+            </p>
+          </motion.div>
+        </div>
+      </section>
+
+    </div>
+  );
+}

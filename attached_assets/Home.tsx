@@ -12,7 +12,7 @@ import imgWhiteKarahi from "@assets/IMG_8097_1780661578261.jpeg";
 import imgChickenTikka from "@assets/c76c6d45-3101-47f5-90c2-bb0e3a83d8f0_1780660063198.jpeg";
 import imgChickenSeekhKabab from "@assets/f66ba0d0-579e-4603-b4b8-dabb30a7101a_1780660063198.jpeg";
 import imgChickenMalaiBoti from "@assets/ba0890a0-85b5-41d2-8aee-dab6d74bbc92_1780660063198.jpeg";
-import imgChickenChargha from "@assets/8b060dd9-6721-4c41-bbf8-a32c2905ab76_1780660063198.jpeg";
+import imabogChickenChargha from "@assets/8b060dd9-6721-4c41-bbf8-a32c2905ab76_1780660063198.jpeg";
 import imgChickenBoti from "@assets/d74aeb64-e1e7-4390-a45d-424a4d0217d3_1780660063199.jpeg";
 import imgChickenTikka2 from "@assets/82088dda-484a-4de7-8748-6d3e617b8629_1780660063199.jpeg";
 import imgBeefTikka from "@assets/bdbc10c6-6875-4316-9986-52d3002306c1_1780660063199.jpeg";
