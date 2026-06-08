@@ -1,0 +1,46 @@
+Cannot find module '@/components/ui/button' or its corresponding type declarations.
+(typescript)
+Ln 3, Col 24
+Cannot find module '@/components/ui/card' or its corresponding type declarations.
+(typescript)
+Ln 4, Col 35
+Cannot find module '@/data/menuData' or its corresponding type declarations.
+(typescript)
+Ln 5, Col 26
+Cannot find module '@/context/CartContext' or its corresponding type declarations.
+(typescript)
+Ln 7, Col 25
+Cannot find module '@/hooks/use-toast' or its corresponding type declarations.
+(typescript)
+Ln 8, Col 26
+Cannot find module '@assets/IMG_8093_1780661578261.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 9, Col 27
+Cannot find module '@assets/IMG_8094_1780661578261.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 10, Col 27
+Cannot find module '@assets/IMG_8097_1780661578261.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 11, Col 28
+Cannot find module '@assets/c76c6d45-3101-47f5-90c2-bb0e3a83d8f0_1780660063198.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 12, Col 29
+Cannot find module '@assets/f66ba0d0-579e-4603-b4b8-dabb30a7101a_1780660063198.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 13, Col 34
+Cannot find module '@assets/ba0890a0-85b5-41d2-8aee-dab6d74bbc92_1780660063198.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 14, Col 33
+Cannot find module '@assets/8b060dd9-6721-4c41-bbf8-a32c2905ab76_1780660063198.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 15, Col 31
+Cannot find module '@assets/d74aeb64-e1e7-4390-a45d-424a4d0217d3_1780660063199.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 16, Col 28
+Cannot find module '@assets/82088dda-484a-4de7-8748-6d3e617b8629_1780660063199.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 17, Col 30
+Cannot find module '@assets/bdbc10c6-6875-4316-9986-52d3002306c1_1780660063199.jpeg' or its corresponding type declarations.
+(typescript)
+Ln 18, Col 26
+Cannot find module '@assets/f0cf03e6-4e9c-4187-bbc9-2c50d19ce86a_1780660063199.jpeg' or its corresponding type declarations.
