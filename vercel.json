@@ -1,0 +1,12 @@
+{
+  "installCommand": "npm install -g pnpm && pnpm install",
+  "buildCommand": "pnpm --filter @workspace/keyani-restaurant run build",
+  "outputDirectory": "artifacts/keyani-restaurant/dist/public",
+  "framework": null,
+  "env": {
+    "BASE_PATH": "/"
+  },
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
