@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 import { MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import gtRoadImg from "@assets/IMG_8124_1781022948760.jpeg";
+import aslamMarketImg from "@assets/IMG_8125_1781022948760.jpeg";
 
 const aslam_hours = [
   { day: "Mon – Sun", time: "7:00 am – 11:30 pm" },
@@ -14,22 +16,22 @@ const gt_hours = [
 
 const locations = [
   {
+    name: "GT Road",
+    address: "GT Road, Wah Cantt, Punjab, Pakistan",
+    phone: "0302 2264444",
+    hours: gt_hours,
+    mapUrl: "https://www.google.com/maps/search/Keyani+Restaurant+GT+Road+Wah+Cantt",
+    description: "Our GT Road branch — a landmark destination on the main road through Wah Cantt with spacious family and bachelor halls.",
+    image: gtRoadImg,
+  },
+  {
     name: "Aslam Market",
     address: "Aslam Market, Wah Cantt, Punjab, Pakistan",
     phone: "0302 5202020",
     hours: aslam_hours,
     mapUrl: "https://www.google.com/maps/search/Keyani+Restaurant+Aslam+Market+Wah+Cantt",
     description: "Our original location and birthplace of Keyani's legendary nashta — serving the community since 1985.",
-    image: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80",
-  },
-  {
-    name: "GT Road",
-    address: "GT Road, Wah Cantt, Punjab, Pakistan",
-    phone: "0302 2264444",
-    hours: gt_hours,
-    mapUrl: "https://www.google.com/maps/search/Keyani+Restaurant+GT+Road+Wah+Cantt",
-    description: "Our second branch on the main GT Road — same Keyani quality and hospitality, more convenient for commuters.",
-    image: "https://images.unsplash.com/photo-1514190051997-0f6f39ca5cde?w=800&q=80",
+    image: aslamMarketImg,
   },
 ];
 
@@ -56,7 +58,7 @@ export default function Locations() {
             >
               <div className="grid grid-cols-1 md:grid-cols-2">
                 <div className="h-64 md:h-auto overflow-hidden">
-                  <img src={loc.image} alt={loc.name} className="w-full h-full object-cover" />
+                  <img src={loc.image} alt={`Keyani ${loc.name}`} className="w-full h-full object-cover" />
                 </div>
                 <div className="p-8 md:p-10 flex flex-col justify-center">
                   <h2 className="font-serif text-3xl font-bold mb-2 text-foreground">
@@ -75,7 +77,6 @@ export default function Locations() {
                     </li>
                   </ul>
 
-                  {/* Hours table */}
                   <div className="bg-background border border-border rounded-xl px-5 py-4 mb-8">
                     <p className="text-xs uppercase tracking-widest text-muted-foreground font-semibold mb-3">Opening Hours</p>
                     <div className="divide-y divide-border">

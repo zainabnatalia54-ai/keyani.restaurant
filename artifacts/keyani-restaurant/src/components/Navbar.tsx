@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, ShoppingBag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useCart } from "@/context/CartContext";
+import logoImg from "@assets/IMG_8126_1781023001726.jpeg";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -29,12 +30,10 @@ export function Navbar() {
 
   return (
     <>
-      <nav className={`fixed top-0 left-0 w-full z-40 transition-all duration-300 ${isScrolled || !isHome ? "bg-background shadow-md border-b border-border py-4" : "bg-transparent py-6"}`}>
+      <nav className={`fixed top-0 left-0 w-full z-40 transition-all duration-300 ${isScrolled || !isHome ? "bg-background shadow-md border-b border-border py-3" : "bg-transparent py-5"}`}>
         <div className="container mx-auto px-4 md:px-6 flex justify-between items-center">
           <Link href="/" className="flex items-center gap-2.5 z-50">
-            <div className="h-10 w-10 rounded-full bg-primary flex items-center justify-center">
-              <span className="font-serif font-bold text-primary-foreground text-lg">K</span>
-            </div>
+            <img src={logoImg} alt="Keyani Logo" className="h-11 w-11 rounded-full object-cover" />
             <span className="font-serif text-2xl font-bold text-primary tracking-wide">Keyani</span>
           </Link>
 

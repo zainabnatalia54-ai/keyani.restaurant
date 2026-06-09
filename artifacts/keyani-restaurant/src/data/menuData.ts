@@ -193,6 +193,9 @@ export const menuData: MenuCategory[] = [
       { id: "cold-drink-1l", name: "Cold Drink (1L)", description: "Chilled soft drink, 1 litre bottle", price: 160 },
       { id: "water-small", name: "Water (Small)", description: "Small chilled water bottle", price: 0, note: "Ask server for price" },
       { id: "water-large", name: "Water (Large)", description: "Large chilled water bottle", price: 0, note: "Ask server for price" },
+      { id: "ocean-bliss", name: "Ocean Bliss", description: "A cool oceanic blend that refreshes your soul with every sip", price: 0, note: "Ask server for price — Signature Drink" },
+      { id: "citrus-twist", name: "Citrus Twist", description: "A zesty twist of citrus goodness to energize your day", price: 0, note: "Ask server for price — Signature Drink" },
+      { id: "strawberry-mist", name: "Strawberry Mist", description: "A sweet & juicy strawberry mist that leaves you craving more", price: 0, note: "Ask server for price — Signature Drink" },
     ],
   },
 ];

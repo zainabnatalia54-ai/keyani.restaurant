@@ -7,15 +7,23 @@ import { ArrowRight, Star, MapPin, ShoppingCart, CalendarDays } from "lucide-rea
 import { useCart } from "@/context/CartContext";
 import { useToast } from "@/hooks/use-toast";
 
+import chickenTikkaImg from "@assets/82088dda-484a-4de7-8748-6d3e617b8629_1781022896293.jpeg";
+import chickenSeekhImg from "@assets/f66ba0d0-579e-4603-b4b8-dabb30a7101a_1781022896293.jpeg";
+import chickenMalaiImg from "@assets/ba0890a0-85b5-41d2-8aee-dab6d74bbc92_1781022896293.jpeg";
+import chickenCharghaImg from "@assets/8b060dd9-6721-4c41-bbf8-a32c2905ab76_1781022896293.jpeg";
+import chickenBotiImg from "@assets/d74aeb64-e1e7-4390-a45d-424a4d0217d3_1781022896293.jpeg";
+import beefTikkaImg from "@assets/bdbc10c6-6875-4316-9986-52d3002306c1_1781022896293.jpeg";
+import chickenReshmiImg from "@assets/f0cf03e6-4e9c-4187-bbc9-2c50d19ce86a_1781022896293.jpeg";
+import drinksPromoImg from "@assets/e0ceac84-9982-40e1-9553-9879bb2fdb80_1781022896293.jpeg";
+
 const POPULAR_DISHES = [
-  { name: "Chicken Tikka", image: "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" },
-  { name: "Chicken Seekh Kabab", image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=400&q=80" },
-  { name: "Chicken Malai Boti", image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400&q=80" },
-  { name: "Chicken Chargha", image: "https://images.unsplash.com/photo-1630851840628-9d25c42c27bb?w=400&q=80" },
-  { name: "Chicken Boti", image: "https://images.unsplash.com/photo-1522253407948-33bb73cb7b80?w=400&q=80" },
-  { name: "Chicken Tikka Special", image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&q=80" },
-  { name: "Beef Tikka", image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=400&q=80" },
-  { name: "Chicken Reshmi Kabab", image: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400&q=80" },
+  { name: "Chicken Tikka", image: chickenTikkaImg },
+  { name: "Chicken Seekh Kabab", image: chickenSeekhImg },
+  { name: "Chicken Malai Boti", image: chickenMalaiImg },
+  { name: "Chicken Chargha", image: chickenCharghaImg },
+  { name: "Chicken Boti", image: chickenBotiImg },
+  { name: "Beef Tikka", image: beefTikkaImg },
+  { name: "Chicken Reshmi Kabab", image: chickenReshmiImg },
 ];
 
 const DAILY_DISHES = [
@@ -25,7 +33,6 @@ const DAILY_DISHES = [
     description: "Our most-requested morning dish. Beef shank slow-cooked overnight in a rich, deeply spiced bone broth — served with naan and fresh ginger. The dish that built Keyani's name.",
     price: 720,
     halfPrice: 410,
-    image: "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=800&q=80",
     tag: "Morning Classic",
   },
   {
@@ -34,7 +41,6 @@ const DAILY_DISHES = [
     description: "Authentic Afghan-style rice layered with slow-cooked mutton, sweet carrots, and raisins — fragrant with whole spices and saffron. A dish that travels well beyond borders.",
     price: 1100,
     halfPrice: 550,
-    image: "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80",
     tag: "Frontier Specialty",
   },
   {
@@ -43,7 +49,6 @@ const DAILY_DISHES = [
     description: "Tender boneless chicken cooked in a creamy white karahi — mild, aromatic, and rich. Made with fresh cream, green chillies, and whole spices. A lighter, fragrant alternative to the classic red karahi.",
     price: 3290,
     halfPrice: 1690,
-    image: "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&q=80",
     tag: "House Favourite",
   },
 ];
@@ -74,7 +79,7 @@ export default function Home() {
       {/* Hero */}
       <section className="relative h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0 bg-cover bg-center"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1544025162-d76694265947?w=1600&q=80')" }} />
+          style={{ backgroundImage: `url(${chickenTikkaImg})` }} />
         <div className="absolute inset-0 z-10 bg-gradient-to-b from-black/80 via-black/60 to-background" />
         <div className="relative z-20 container mx-auto px-4 text-center">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }} className="max-w-3xl mx-auto">
@@ -111,15 +116,11 @@ export default function Home() {
               {dishOfTheDay.tag}
             </span>
           </div>
-          <motion.div key={dishOfTheDay.id} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="max-w-5xl mx-auto">
-            <Card className="overflow-hidden border-border bg-card grid grid-cols-1 md:grid-cols-2">
-              <div className="h-72 md:h-auto overflow-hidden relative">
-                <img src={dishOfTheDay.image} alt={dishOfTheDay.name} className="w-full h-full object-cover" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent md:bg-gradient-to-r md:from-transparent md:to-transparent" />
-              </div>
-              <CardContent className="p-8 md:p-12 flex flex-col justify-center">
-                <p className="text-muted-foreground text-lg leading-relaxed mb-8">{dishOfTheDay.description}</p>
-                <div className="flex items-center gap-4 mb-8">
+          <motion.div key={dishOfTheDay.id} initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }} className="max-w-3xl mx-auto">
+            <Card className="overflow-hidden border-border bg-card">
+              <CardContent className="p-8 md:p-12 flex flex-col items-center text-center">
+                <p className="text-muted-foreground text-lg leading-relaxed mb-8 max-w-xl">{dishOfTheDay.description}</p>
+                <div className="flex items-center gap-6 mb-8">
                   <div className="text-center">
                     <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">Full</p>
                     <p className="text-primary font-bold text-2xl">Rs. {dishOfTheDay.price}</p>
@@ -131,10 +132,10 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="flex gap-3">
-                  <Button onClick={() => handleAddDish("full")} className="flex-1 font-semibold h-12">
+                  <Button onClick={() => handleAddDish("full")} className="font-semibold h-12 px-6">
                     <ShoppingCart className="mr-2 h-4 w-4" /> Add Full
                   </Button>
-                  <Button onClick={() => handleAddDish("half")} variant="outline" className="flex-1 font-semibold h-12 border-primary text-primary hover:bg-primary hover:text-primary-foreground">
+                  <Button onClick={() => handleAddDish("half")} variant="outline" className="font-semibold h-12 px-6 border-primary text-primary hover:bg-primary hover:text-primary-foreground">
                     <ShoppingCart className="mr-2 h-4 w-4" /> Add Half
                   </Button>
                 </div>
@@ -159,12 +160,10 @@ export default function Home() {
           <div className="flex overflow-x-auto pb-8 -mx-4 px-4 gap-6 snap-x snap-mandatory scrollbar-hide">
             {nashtaItems.map((item) => (
               <div key={item.id} className="min-w-[280px] md:min-w-[320px] snap-center">
-                <div className="rounded-2xl overflow-hidden bg-background border border-border">
-                  <div className="p-5">
-                    <h4 className="font-serif text-xl font-bold mb-1">{item.name}</h4>
-                    <p className="text-primary font-bold mb-3">Rs. {item.price}</p>
-                    <p className="text-sm text-muted-foreground line-clamp-2">{item.description}</p>
-                  </div>
+                <div className="rounded-2xl overflow-hidden bg-background border border-border p-5">
+                  <h4 className="font-serif text-xl font-bold mb-1">{item.name}</h4>
+                  <p className="text-primary font-bold mb-3">Rs. {item.price}</p>
+                  <p className="text-sm text-muted-foreground line-clamp-2">{item.description}</p>
                 </div>
               </div>
             ))}
@@ -212,8 +211,33 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Signature Drinks Promo */}
+      <section className="py-0 bg-card border-y border-border overflow-hidden">
+        <div className="grid grid-cols-1 md:grid-cols-2">
+          <div className="relative h-80 md:h-auto overflow-hidden">
+            <img src={drinksPromoImg} alt="Keyani Signature Drinks" className="w-full h-full object-cover" />
+          </div>
+          <div className="p-10 md:p-16 flex flex-col justify-center">
+            <div className="inline-flex items-center gap-2 bg-primary/15 text-primary font-semibold px-4 py-1.5 rounded-full text-sm mb-6 w-fit">
+              🥤 Now Available
+            </div>
+            <h2 className="font-serif text-4xl font-bold text-foreground mb-4">
+              Refreshing Sips of Joy
+            </h2>
+            <p className="text-muted-foreground text-lg mb-8">
+              Three flavours. One perfect escape. Try our signature drinks — <span className="text-primary font-semibold">Ocean Bliss</span>, <span className="text-primary font-semibold">Citrus Twist</span>, and <span className="text-primary font-semibold">Strawberry Mist</span>.
+            </p>
+            <Link href="/menu">
+              <Button size="lg" className="h-12 px-8 font-semibold w-fit">
+                See Full Drinks Menu <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* Reviews */}
-      <section className="py-24 bg-card border-y border-border">
+      <section className="py-24 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="font-serif text-4xl font-bold text-foreground mb-4">What Our Guests Say</h2>
@@ -227,7 +251,7 @@ export default function Home() {
               { initial: "A", color: "bg-accent/20 text-accent", name: "Abdullah Tariq", text: "Best place for Nashta in Wah Cantt. Excellent service with food that never disappoints." },
               { initial: "H", color: "bg-primary/20 text-primary", name: "Hira Asad", text: "Such a hospitable environment. Staff is friendly and food is delicious. Separate halls for families and bachelors ♥️" },
             ].map((r) => (
-              <Card key={r.name} className="bg-background border-border p-8">
+              <Card key={r.name} className="bg-card border-border p-8">
                 <p className="text-lg italic mb-6">"{r.text}"</p>
                 <div className="flex items-center gap-4">
                   <div className={`w-12 h-12 rounded-full ${r.color} flex items-center justify-center font-bold text-xl`}>{r.initial}</div>
@@ -248,16 +272,16 @@ export default function Home() {
       </section>
 
       {/* Visit Us */}
-      <section className="py-24 bg-background">
+      <section className="py-24 bg-card border-t border-border">
         <div className="container mx-auto px-4 text-center">
           <h2 className="font-serif text-4xl font-bold text-foreground mb-12">Visit Us</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-            <div className="flex flex-col items-center p-8 bg-card rounded-2xl border border-border">
+            <div className="flex flex-col items-center p-8 bg-background rounded-2xl border border-border">
               <MapPin className="h-10 w-10 text-primary mb-4" />
               <h3 className="font-serif text-2xl font-bold mb-2">Aslam Market</h3>
               <p className="text-primary">0302 5202020</p>
             </div>
-            <div className="flex flex-col items-center p-8 bg-card rounded-2xl border border-border">
+            <div className="flex flex-col items-center p-8 bg-background rounded-2xl border border-border">
               <MapPin className="h-10 w-10 text-primary mb-4" />
               <h3 className="font-serif text-2xl font-bold mb-2">GT Road</h3>
               <p className="text-primary">0302 2264444</p>

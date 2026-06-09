@@ -1,6 +1,7 @@
 import { Link } from "wouter";
 import { MapPin, Phone } from "lucide-react";
 import { SiTiktok, SiInstagram, SiFacebook } from "react-icons/si";
+import logoImg from "@assets/IMG_8126_1781023001726.jpeg";
 
 export function Footer() {
   return (
@@ -36,9 +37,7 @@ export function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
             <div className="col-span-1">
               <Link href="/" className="flex items-center gap-2.5 mb-4">
-                <div className="h-10 w-10 rounded-full bg-primary flex items-center justify-center">
-                  <span className="font-serif font-bold text-primary-foreground text-lg">K</span>
-                </div>
+                <img src={logoImg} alt="Keyani Logo" className="h-11 w-11 rounded-full object-cover" />
                 <span className="font-serif text-2xl font-bold text-primary tracking-wide">Keyani</span>
               </Link>
               <p className="text-muted-foreground mb-6">
