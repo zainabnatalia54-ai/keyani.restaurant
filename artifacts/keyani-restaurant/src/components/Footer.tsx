@@ -85,10 +85,11 @@ export function Footer() {
             </div>
           </div>
 
-          <div className="pt-8 border-t border-border text-center">
+          <div className="pt-8 border-t border-border text-center space-y-1">
             <p className="text-muted-foreground text-sm">
               &copy; {new Date().getFullYear()} Keyani Restaurant. All Rights Reserved.
             </p>
+            <p className="text-muted-foreground/50 text-xs">Designed & Developed by NZK</p>
           </div>
         </div>
       </div>
