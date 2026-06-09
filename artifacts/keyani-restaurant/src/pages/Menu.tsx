@@ -13,16 +13,17 @@ export default function Menu() {
   const { toast } = useToast();
 
   const handleAdd = (item: MenuItem) => {
+    if (item.price === 0) return;
     addItem(item);
     toast({ title: "Added to cart", description: `${item.name} added to your order.`, duration: 1500 });
   };
 
   const categories = [{ id: "all", emoji: "🍽️", name: "All" }, ...menuData];
-  const displayData = activeCategory === "all" ? menuData : menuData.filter(c => c.id === activeCategory);
+  const displayData = activeCategory === "all" ? menuData : menuData.filter((c) => c.id === activeCategory);
 
   return (
     <div className="min-h-screen bg-background pt-24 pb-20">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 max-w-5xl">
         <div className="text-center mb-12">
           <h1 className="font-serif text-5xl font-bold text-foreground mb-4">Our Menu</h1>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
@@ -31,7 +32,7 @@ export default function Menu() {
         </div>
 
         {/* Category Filter */}
-        <div className="flex gap-3 overflow-x-auto pb-4 mb-12 scrollbar-hide">
+        <div className="flex gap-2 overflow-x-auto pb-4 mb-12 scrollbar-hide">
           {categories.map((cat) => (
             <button
               key={cat.id}
@@ -50,43 +51,59 @@ export default function Menu() {
         {/* Menu Sections */}
         {displayData.map((category) => (
           <div key={category.id} className="mb-16">
-            <h2 className="font-serif text-3xl font-bold text-foreground mb-8 flex items-center gap-3">
+            <h2 className="font-serif text-3xl font-bold text-foreground mb-6 flex items-center gap-3 border-b border-border pb-4">
               <span>{category.emoji}</span>
               <span>{category.name}</span>
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="flex flex-col gap-3">
               {category.items.map((item, i) => (
                 <motion.div
                   key={item.id}
-                  initial={{ opacity: 0, y: 16 }}
+                  initial={{ opacity: 0, y: 10 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
-                  transition={{ delay: i * 0.04 }}
-                  className="bg-card border border-border rounded-2xl overflow-hidden hover:border-primary/40 transition-colors group"
+                  transition={{ delay: i * 0.03 }}
+                  className="bg-card border border-border rounded-xl px-5 py-4 flex items-center justify-between gap-4 hover:border-primary/30 transition-colors"
                 >
-                  {item.image && (
-                    <div className="h-48 overflow-hidden">
-                      <img
-                        src={item.image}
-                        alt={item.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
+                  <div className="flex-1 min-w-0">
+                    <div className="flex items-center gap-2 flex-wrap">
+                      <h3 className="font-serif font-semibold text-base text-foreground leading-tight">
+                        {item.name}
+                      </h3>
+                      {item.note && (
+                        <span className="text-xs bg-accent/20 text-accent font-medium px-2 py-0.5 rounded-full flex-shrink-0">
+                          {item.note}
+                        </span>
+                      )}
                     </div>
-                  )}
-                  <div className="p-5">
-                    <h3 className="font-serif font-bold text-lg mb-1 text-foreground">{item.name}</h3>
-                    <p className="text-sm text-muted-foreground mb-4 line-clamp-2">{item.description}</p>
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <span className="text-primary font-bold text-lg">Rs. {item.price}</span>
-                        {item.halfPrice && (
-                          <span className="text-muted-foreground text-sm ml-2">/ Half Rs. {item.halfPrice}</span>
-                        )}
-                      </div>
-                      <Button size="sm" onClick={() => handleAdd(item)} className="h-9">
-                        <ShoppingCart className="h-4 w-4 mr-1" /> Add
+                    <p className="text-sm text-muted-foreground mt-1 leading-snug">{item.description}</p>
+                  </div>
+
+                  <div className="flex items-center gap-3 flex-shrink-0">
+                    <div className="text-right">
+                      {item.price > 0 ? (
+                        <>
+                          <p className="text-primary font-bold text-base leading-tight">Rs. {item.price}</p>
+                          {item.halfPrice && (
+                            <p className="text-muted-foreground text-xs leading-tight">
+                              Half Rs. {item.halfPrice}
+                            </p>
+                          )}
+                        </>
+                      ) : (
+                        <p className="text-muted-foreground text-sm">Ask server</p>
+                      )}
+                    </div>
+                    {item.price > 0 && (
+                      <Button
+                        size="icon"
+                        variant="outline"
+                        className="h-9 w-9 rounded-full border-primary/40 text-primary hover:bg-primary hover:text-primary-foreground flex-shrink-0"
+                        onClick={() => handleAdd(item)}
+                      >
+                        <ShoppingCart className="h-4 w-4" />
                       </Button>
-                    </div>
+                    )}
                   </div>
                 </motion.div>
               ))}
